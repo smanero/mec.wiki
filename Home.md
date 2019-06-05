@@ -1,6 +1,6 @@
 # Welcome to the biggit wiki!
 
-Project with aim in LEARNING!!! Work with IntelliJ IDEA, LibGDX, Gradle and Git as main concept.
+Project with aim in LEARNING!!! Work with IntelliJ IDEA, Kotlin, LibGDX, Gradle and Git as main aims.
 
 On the other side, if we get to test, develop and design a release version those main concepts...
 eValhalla's doors would well be wide open for us...
