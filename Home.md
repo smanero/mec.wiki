@@ -2,7 +2,8 @@
 
 Project with aim in LEARNING!!! Work with IntelliJ IDEA, LibGDX, Gradle and Git as main concept.
 
-On the other side, if we get to test, develop and design a release version for Ubuntu 18 with those main concepts...  eValhalla's doors would well be wide open for us...
+On the other side, if we get to test, develop and design a release version those main concepts...
+eValhalla's doors would well be wide open for us...
 
 ## Settings
 * ubuntu 18
